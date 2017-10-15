@@ -13,4 +13,5 @@
 ```
 $ 7za.exe a -t7z -m0=lzma -mx=9 -mfb=64 -md=32m -ms=on 檔名.7z 資料夾名
 ```
-
+## sfx 檔
+* https://github.com/alur/WinUnionFS
